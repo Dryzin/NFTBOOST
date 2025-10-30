@@ -9,7 +9,7 @@ const inter = Inter({
 })
 
 const poppins = Poppins({
-  weight:'600',
+  weight: ['600'],
   subsets: ['latin'],
   display:'swap',
   variable: '--font-poppins'
@@ -22,8 +22,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
 return (
-  <html lang="pt-Br" className='font-inter'>
-  <body className={`${inter.variable} ${poppins.variable} font-inter `}>{children}</body>
+  <html lang="pt-Br">
+    <body className={`${inter.variable} ${poppins.variable} font-sans`}>{children}</body>
   </html>
 )
 }
